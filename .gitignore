@@ -15,6 +15,22 @@ agent-maintained/
 *.temp
 .cache/
 
+# HAM cleanup snapshots (record backups; may contain customer data)
+tools/.ham_cleanup/
+
+# Local FileMaker hot-patch backups (never commit)
+backups/
+
+# Dev/Prod Save-as-XML snapshots (script source; may contain secrets)
+tools/.dev_prod_compare/
+
+# Local MCP credentials (do not commit API keys)
+.cursor/mcp.json
+tools/mcp-v2/.state/
+.env
+.env.*
+!.env.example
+
 # Local-only docs (confidential or file-specific; not part of the shared workflow base)
 ARCHITECTURE.md
 RANCHER_API_PERFORMANCE_REVIEW.md
